@@ -30,7 +30,7 @@ Or download a prebuilt binary from the [releases page](https://github.com/rakyll
 ## Setup
 
 ```bash
-cd benchmarks/fastapi-realworld-sync-async
+cd fastapi-sync-vs-async-benchmark
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
